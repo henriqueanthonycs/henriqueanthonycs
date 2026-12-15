@@ -1,5 +1,5 @@
 """Atualiza apenas os dois SVGs. README nunca é lido nem alterado."""
-# Versao 2026-12-15: paineis sem legendas, indentacao validada.
+# VERSAO: AZUL-SEM-LEGENDAS-V4
 import json
 import math
 import os
@@ -93,3 +93,36 @@ def base(title,sub):
 def finish(p):
     return '\n'.join(p+['</svg>'])+'\n'
 
+
+def radar(names,counts,total):
+    p=base('Mapa de linguagens','FIG. 01 / PRESENÇA NOS PROJETOS')
+    if not names:
+        p.append(text(240,190,'Aguardando consulta ao GitHub' if total is None else 'Nenhuma linguagem detectada',15,MUTED,'middle'))
+        return finish(p)
+    if len(names)<3 or len(names)>8:
+        # Barras para casos em que o radar não seria legível. Nenhuma linguagem omitida.
+        height=max(360,110+28*len(names))
+        p[0]=p[0].replace('height="360"','height="'+str(height)+'"').replace('0 0 480 360','0 0 480 '+str(height))
+        p[2]=p[2].replace('height="358"','height="'+str(height-2)+'"')
+        for i,n in enumerate(names):
+            y=80+i*28
+            f=counts[n]/total
+            p.append(text(20,y+12,n,11,INK))
+            p.append(f'<rect x="155" y="{y}" width="250" height="14" rx="3" fill="{BORDER}"/>')
+            p.append(f'<rect x="155" y="{y}" width="{250*f:.2f}" height="14" rx="3" fill="{BLUE}"/>')
+            p.append(text(460,y+12,f'{f:.0%}',11,GOLD,'end'))
+        return finish(p)
+    cx,cy,r=240,190,89
+    def pt(i,f):
+        a=-math.pi/2+2*math.pi*i/len(names)
+        return cx+r*f*math.cos(a),cy+r*f*math.sin(a)
+    def poly(vals):
+        return ' '.join(f'{x:.2f},{y:.2f}' for i,v in enumerate(vals) for x,y in [pt(i,v)])
+    for level in range(1,6):
+        p.append(f'<polygon points="{poly([level/5]*len(names))}" fill="none" stroke="{BORDER}"/>')
+    for i,n in enumerate(names):
+        x,y=pt(i,1)
+        p.append(f'<line x1="{cx}" y1="{cy}" x2="{x}" y2="{y}" stroke="{BORDER}"/>')
+        x,y=pt(i,1.21)
+        anchor='middle' if abs(x-cx)<10 else ('start' if x>cx else 'end')
+        label=f'{counts.get(n,0)/total:.0%}' if total else '—'
