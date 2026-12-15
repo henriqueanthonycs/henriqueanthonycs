@@ -132,8 +132,6 @@ def radar(names,counts,total):
         for i,v in enumerate(vals):
             x,y=pt(i,v)
             p.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="3.5" fill="{BLUE}"/>')
-    p.append(text(240,325,f'{total} projetos públicos autorais · sem forks' if total is not None else 'Aguardando primeira atualização',11,MUTED,'middle'))
-    p.append(text(240,341,'Percentual de projetos com a linguagem · não proficiência',10,MUTED,'middle'))
     return finish(p)
 
 
