@@ -15,7 +15,12 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 USER = os.getenv('GITHUB_REPOSITORY_OWNER', 'henriqueanthonycs')
 TOKEN = os.getenv('GITHUB_TOKEN')
-BG, BORDER, INK, MUTED, GOLD, BLUE = '#15171B','#3C3C3B','#E7E3D9','#A4A6A8','#C3AC82','#8EAEB9'
+BG = '#0A101C'
+BORDER = '#164D73'
+INK = '#A6E3FF'
+MUTED = '#7399BA'
+GOLD = '#00BFFF'
+BLUE = '#00BFFF'
 
 
 def api(path, params=None, empty_repo=False):
@@ -137,7 +142,7 @@ def radar(names,counts,total):
 def stats(repos,commits,stamp):
     p=base('Atividade no GitHub','FIG. 02 / REGISTRO DIGITAL')
     for y,label,value,detail in [(76,'Repositórios',repos,'Todos os repositórios públicos da conta'),(192,'Commits',commits,'Seus commits nas branches padrão dos seus repositórios públicos')]:
-        p.append(f'<rect x="20" y="{y}" width="440" height="104" rx="5" fill="#1B1D22" stroke="{BORDER}"/>')
+        p.append(f'<rect x="20" y="{y}" width="440" height="104" rx="5" fill="#0D1929" stroke="{BORDER}"/>')
         p.append(text(34,y+22,label,14,MUTED))
         p.append(text(34,y+63,f'{value:,}'.replace(',','.') if value is not None else '—',36,GOLD,weight='bold',font='Georgia, serif'))
         p.append(text(34,y+87,detail,11,MUTED))
