@@ -4,7 +4,32 @@
 <text x="20" y="24" font-family="monospace" font-size="10" font-weight="bold" text-anchor="start" fill="#C3AC82">FIG. 01 / EVIDÊNCIA NOS REPOSITÓRIOS</text>
 <text x="20" y="50" font-family="Georgia, serif" font-size="23" font-weight="normal" text-anchor="start" fill="#E7E3D9">Mapa de tecnologias</text>
 <path d="M20 62H460" stroke="#3C3C3B"/>
-<text x="240" y="188" font-family="Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#A4A6A8">Aguardando dados de linguagens</text>
-<text x="240" y="325" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#A4A6A8">Dados ainda não consultados</text>
+<polygon points="240.00,171.00 258.07,184.13 251.17,205.37 228.83,205.37 221.93,184.13" fill="none" stroke="#3C3C3B"/>
+<polygon points="240.00,152.00 276.14,178.26 262.34,220.74 217.66,220.74 203.86,178.26" fill="none" stroke="#3C3C3B"/>
+<polygon points="240.00,133.00 294.21,172.39 273.50,236.11 206.50,236.11 185.79,172.39" fill="none" stroke="#3C3C3B"/>
+<polygon points="240.00,114.00 312.28,166.51 284.67,251.49 195.33,251.49 167.72,166.51" fill="none" stroke="#3C3C3B"/>
+<polygon points="240.00,95.00 330.35,160.64 295.84,266.86 184.16,266.86 149.65,160.64" fill="none" stroke="#3C3C3B"/>
+<line x1="240" y1="190" x2="240.0" y2="95.0" stroke="#3C3C3B"/>
+<line x1="240" y1="190" x2="330.35036904803957" y2="160.64338553438" stroke="#3C3C3B"/>
+<line x1="240" y1="190" x2="295.8395989677849" y2="266.85661446562" stroke="#3C3C3B"/>
+<line x1="240" y1="190" x2="184.16040103221508" y2="266.85661446562" stroke="#3C3C3B"/>
+<line x1="240" y1="190" x2="149.6496309519604" y2="160.64338553438" stroke="#3C3C3B"/>
+<polygon points="240.00,126.67 270.12,180.21 258.61,215.62 221.39,215.62 209.88,180.21" fill="#8EAEB9" fill-opacity=".24" stroke="#8EAEB9" stroke-width="2"/>
+<circle cx="240.0" cy="126.66666666666667" r="3.5" fill="#8EAEB9"/>
+<text x="240.0" y="79.80000000000001" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#E7E3D9">HTML</text>
+<text x="240.0" y="92.80000000000001" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#C3AC82">67%</text>
+<circle cx="270.11678968267984" cy="180.21446184479333" r="3.5" fill="#8EAEB9"/>
+<text x="344.8064280957259" y="155.9463272198808" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#E7E3D9">CSS</text>
+<text x="344.8064280957259" y="168.9463272198808" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start" fill="#C3AC82">33%</text>
+<circle cx="258.6131996559283" cy="215.61887148854" r="3.5" fill="#8EAEB9"/>
+<text x="304.77393480263055" y="279.1536727801192" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#E7E3D9">JavaScript</text>
+<text x="304.77393480263055" y="292.1536727801192" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start" fill="#C3AC82">33%</text>
+<circle cx="221.38680034407167" cy="215.61887148854" r="3.5" fill="#8EAEB9"/>
+<text x="175.22606519736948" y="279.1536727801192" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#E7E3D9">Jupyter Notebook</text>
+<text x="175.22606519736948" y="292.1536727801192" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="end" fill="#C3AC82">33%</text>
+<circle cx="209.88321031732013" cy="180.21446184479333" r="3.5" fill="#8EAEB9"/>
+<text x="135.19357190427408" y="155.9463272198808" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#E7E3D9">Python</text>
+<text x="135.19357190427408" y="168.9463272198808" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="end" fill="#C3AC82">33%</text>
+<text x="240" y="325" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#A4A6A8">Presença em 3 projetos públicos autorais</text>
 <text x="240" y="341" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#A4A6A8">Frequência de uso, não nível de domínio · até 8 linguagens</text>
 </svg>
