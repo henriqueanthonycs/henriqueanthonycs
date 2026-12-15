@@ -1,67 +1,3 @@
-"""Atualiza apenas os dois SVGs. README nunca é lido nem alterado."""
-import json
-import math
-import os
-import sys
-import time
-from collections import Counter
-from datetime import datetime, timezone
-from html import escape
-from pathlib import Path
-from urllib.error import HTTPError, URLError
-from urllib.parse import quote, urlencode
-from urllib.request import Request, urlopen
-
-ROOT = Path(__file__).resolve().parents[1]
-USER = os.getenv('GITHUB_REPOSITORY_OWNER', 'henriqueanthonycs')
-TOKEN = os.getenv('GITHUB_TOKEN')
-BG = '#0A101C'
-BORDER = '#164D73'
-INK = '#A6E3FF'
-MUTED = '#7399BA'
-GOLD = '#00BFFF'
-BLUE = '#00BFFF'
-
-
-def api(path, params=None, empty_repo=False):
-    url = 'https://api.github.com' + path + ('?' + urlencode(params) if params else '')
-    last = None
-    for token in ([TOKEN, None] if TOKEN else [None]):
-        headers = {'Accept':'application/vnd.github+json','User-Agent':'profile-panels','X-GitHub-Api-Version':'2022-11-28'}
-        if token:
-            headers['Authorization'] = 'Bearer ' + token
-        for attempt in range(3):
-            try:
-                with urlopen(Request(url, headers=headers), timeout=30) as response:
-                    return json.load(response)
-            except HTTPError as exc:
-                if exc.code == 409 and empty_repo:
-                    return []
-                last = RuntimeError(f'{path}: HTTP {exc.code} — {exc.read(500).decode("utf-8", "replace")}')
-                if exc.code in (429,500,502,503,504) and attempt < 2:
-                    time.sleep(2**attempt)
-                    continue
-                break
-            except (URLError, TimeoutError) as exc:
-                last = RuntimeError(f'{path}: {exc}')
-                if attempt < 2:
-                    time.sleep(2**attempt)
-    raise last
-
-
-def pages(path, empty_repo=False, **params):
-    page=1
-    while True:
-        items=api(path,dict(params,per_page=100,page=page),empty_repo=empty_repo)
-        if not isinstance(items,list):
-            raise RuntimeError(f'Resposta inesperada em {path}')
-        yield from items
-        if len(items)<100:
-            return
-        page+=1
-
-
-def collect():
     u=quote(USER,safe='')
     profile=api('/users/'+u)
     repos=[r for r in pages('/users/'+u+'/repos',type='owner') if not r.get('private')]
@@ -94,7 +30,7 @@ def finish(p):
 
 
 def radar(names,counts,total):
-    p=base('')
+    p=base('Mapa de linguagens','FIG. 01 / PRESENÇA NOS PROJETOS')
     if not names:
         p.append(text(240,190,'Aguardando consulta ao GitHub' if total is None else 'Nenhuma linguagem detectada',15,MUTED,'middle'))
         return finish(p)
@@ -137,11 +73,10 @@ def radar(names,counts,total):
 
 def stats(repos,commits,stamp):
     p=base('Atividade no GitHub','FIG. 02 / REGISTRO DIGITAL')
-    for y,label,value,detail in [(76,repos),(192,commits)]:
+    for y,label,value in [(76,'Repositórios',repos),(192,'Commits',commits)]:
         p.append(f'<rect x="20" y="{y}" width="440" height="104" rx="5" fill="#0D1929" stroke="{BORDER}"/>')
-        p.append(text(34,y+22,label,14,MUTED))
-        p.append(text(34,y+63,f'{value:,}'.replace(',','.') if value is not None else '—',36,GOLD,weight='bold',font='Georgia, serif'))
-        p.append(text(34,y+87,detail,11,MUTED))
+        p.append(text(34,y+31,label,14,MUTED))
+        p.append(text(34,y+76,f'{value:,}'.replace(',','.') if value is not None else '—',36,GOLD,weight='bold',font='Georgia, serif'))
     p.append(text(240,340,stamp,10,MUTED,'middle'))
     return finish(p)
 
