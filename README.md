@@ -1,8 +1,8 @@
 <h1 align="center">Hello, I'm Henrique Anthony</h1>
 
-<h3 align="center">Analista de Dados em formação</h3>
+<h3 align="center">Analista de Dados</h3>
 
-<p align="center"><i>Os dados revelam padrões; a curiosidade nos leva a compreender o porquê.</i></p>
+<p align="center"><i>Os dados revelam padrões; a curiosidade nos leva a compreende-los.</i></p>
 
 <p align="center"><img src="assets/divisor.svg" width="80%" alt="Divisor científico"></p>
 
