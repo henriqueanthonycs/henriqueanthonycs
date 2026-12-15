@@ -24,14 +24,6 @@ Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal de Goi�
 - Análise de dados — tratamento, exploração e interpretação de dados.
 - [Portal Legislativo Municipal](https://github.com/henriqueanthonycs/portal-legislativo-municipal) — acesso à informação legislativa.
 
-<h2 align="center">Conecte-se comigo</h2>
-
-<p align="center">
-  <a href="https://github.com/henriqueanthonycs"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/henrique-anthony-data-analyst/"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn"></a>
-  <a href="mailto:henriqueanthonycs@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="E-mail"></a>
-</p>
-
 <h2 align="center">Tecnologias</h2>
 
 <!-- Edite os ícones manualmente. O gráfico é gerado independentemente pela API do GitHub. -->
@@ -46,6 +38,14 @@ Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal de Goi�
   <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub e VS Code" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="46" alt="Pandas" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="46" alt="Jupyter" />
+</p>
+
+<h2 align="center">Redes Sociais</h2>
+
+<p align="center">
+  <a href="https://github.com/henriqueanthonycs"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/henrique-anthony-data-analyst/"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn"></a>
+  <a href="mailto:henriqueanthonycs@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="E-mail"></a>
 </p>
 
 <p align="center"><img src="assets/divisor.svg" width="80%" alt="Divisor científico"></p>
