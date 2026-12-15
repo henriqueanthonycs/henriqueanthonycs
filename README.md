@@ -6,7 +6,7 @@
 
 <p align="center"><img src="assets/divisor.svg" width="80%" alt="Divisor científico"></p>
 
-## Sobre mim
+## Sobre:
 <p align="justify">
 Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal de Goiás (IFG), com foco em Análise de Dados e Computação Científica. Meus interesses incluem modelagem matemática, análise estatística, inteligência artificial e pesquisa científica. Busco aplicar métodos computacionais à investigação de problemas complexos, à identificação de padrões e à produção de conhecimento baseado em evidências.
 </p>
