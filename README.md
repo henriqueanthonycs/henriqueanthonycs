@@ -14,11 +14,11 @@ Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal de Goi�
 
 <p align="center">
   <a href="https://github.com/henriqueanthonycs"><img src="https://skillicons.dev/icons?i=github" width="44" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/SEU-PERFIL/"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn"></a>
-  <a href="mailto:SEU-EMAIL"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="E-mail"></a>
+  <a href="https://www.linkedin.com/in/henrique-anthony-data-analyst/"><img src="https://skillicons.dev/icons?i=linkedin" width="44" alt="LinkedIn"></a>
+  <a href="mailto:henriqueanthonycs@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="44" alt="E-mail"></a>
 </p>
 
-<h2 align="center">Linguagens e tecnologias</h2>
+<h2 align="center">Tecnologias</h2>
 
 <!-- Edite os ícones manualmente. O gráfico é gerado independentemente pela API do GitHub. -->
 <p align="center">
@@ -41,8 +41,6 @@ Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal de Goi�
   <img src="assets/github-stats.svg" width="48%" alt="Total de repositórios públicos e commits de autoria própria nas branches padrão desses repositórios">
 </p>
 
-<p align="center"><sub>Radar: presença das linguagens detectadas automaticamente nos projetos públicos, não nível de domínio. Indicadores atualizados automaticamente.</sub></p>
-
 <h2 align="center">Projetos em destaque</h2>
 
 - Armazenamento de informação em DNA — pesquisa teórica e computacional.
@@ -50,4 +48,4 @@ Estudante de Análise e Desenvolvimento de Sistemas no Instituto Federal de Goi�
 - [Portal Legislativo Municipal](https://github.com/henriqueanthonycs/portal-legislativo-municipal) — acesso à informação legislativa.
 
 <p align="center"><img src="assets/divisor.svg" width="80%" alt="Divisor científico"></p>
-<p align="center"><sub>Ciência · Matemática · Computação</sub></p>
+<p align="center"><sub>Ciência · Matemática · Dados </sub></p>
