@@ -94,7 +94,7 @@ def finish(p):
 
 
 def radar(names,counts,total):
-    p=base('Mapa de linguagens','FIG. 01 / PRESENÇA NOS PROJETOS')
+    p=base('')
     if not names:
         p.append(text(240,190,'Aguardando consulta ao GitHub' if total is None else 'Nenhuma linguagem detectada',15,MUTED,'middle'))
         return finish(p)
@@ -110,8 +110,6 @@ def radar(names,counts,total):
             p.append(f'<rect x="155" y="{y}" width="250" height="14" rx="3" fill="{BORDER}"/>')
             p.append(f'<rect x="155" y="{y}" width="{250*f:.2f}" height="14" rx="3" fill="{BLUE}"/>')
             p.append(text(460,y+12,f'{f:.0%}',11,GOLD,'end'))
-        p.append(text(240,height-25,f'{total} projetos públicos autorais · sem forks',11,MUTED,'middle'))
-        p.append(text(240,height-10,'Percentual de projetos com a linguagem · não proficiência',10,MUTED,'middle'))
         return finish(p)
     cx,cy,r=240,190,89
     def pt(i,f):
@@ -141,7 +139,7 @@ def radar(names,counts,total):
 
 def stats(repos,commits,stamp):
     p=base('Atividade no GitHub','FIG. 02 / REGISTRO DIGITAL')
-    for y,label,value,detail in [(76,'Repositórios',repos,'Todos os repositórios públicos da conta'),(192,'Commits',commits,'Seus commits nas branches padrão dos seus repositórios públicos')]:
+    for y,label,value,detail in [(76,repos),(192,commits)]:
         p.append(f'<rect x="20" y="{y}" width="440" height="104" rx="5" fill="#0D1929" stroke="{BORDER}"/>')
         p.append(text(34,y+22,label,14,MUTED))
         p.append(text(34,y+63,f'{value:,}'.replace(',','.') if value is not None else '—',36,GOLD,weight='bold',font='Georgia, serif'))
