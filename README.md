@@ -1,4 +1,4 @@
-<h1 align="center">Hello, I'm Henrique Anthony</h1>
+<h1 align="center">I'm Henrique Anthony</h1>
 
 <h3 align="center">Analista de Dados</h3>
 
