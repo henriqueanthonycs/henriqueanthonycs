@@ -6,11 +6,11 @@
 <path d="M20 62H460" stroke="#3C3C3B"/>
 <rect x="20" y="76" width="440" height="104" rx="5" fill="#1B1D22" stroke="#3C3C3B"/>
 <text x="34" y="98" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#A4A6A8">Repositórios</text>
-<text x="34" y="139" font-family="Georgia, serif" font-size="36" font-weight="bold" text-anchor="start" fill="#C3AC82">—</text>
+<text x="34" y="139" font-family="Georgia, serif" font-size="36" font-weight="bold" text-anchor="start" fill="#C3AC82">5</text>
 <text x="34" y="163" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#A4A6A8">Todos os repositórios públicos da conta</text>
 <rect x="20" y="192" width="440" height="104" rx="5" fill="#1B1D22" stroke="#3C3C3B"/>
 <text x="34" y="214" font-family="Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#A4A6A8">Commits</text>
-<text x="34" y="255" font-family="Georgia, serif" font-size="36" font-weight="bold" text-anchor="start" fill="#C3AC82">—</text>
+<text x="34" y="255" font-family="Georgia, serif" font-size="36" font-weight="bold" text-anchor="start" fill="#C3AC82">27</text>
 <text x="34" y="279" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#A4A6A8">Seus commits nas branches padrão dos seus repositórios públicos</text>
-<text x="240" y="340" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#A4A6A8">Aguardando primeira atualização</text>
+<text x="240" y="340" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#A4A6A8">Atualizado em 15/12/2026 UTC</text>
 </svg>

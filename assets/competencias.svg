@@ -4,5 +4,32 @@
 <text x="20" y="24" font-family="monospace" font-size="10" font-weight="bold" text-anchor="start" fill="#C3AC82">FIG. 01 / PRESENÇA NOS PROJETOS</text>
 <text x="20" y="50" font-family="Georgia, serif" font-size="23" font-weight="normal" text-anchor="start" fill="#E7E3D9">Mapa de linguagens</text>
 <path d="M20 62H460" stroke="#3C3C3B"/>
-<text x="240" y="190" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#A4A6A8">Aguardando consulta ao GitHub</text>
+<polygon points="240.00,172.20 256.93,184.50 250.46,204.40 229.54,204.40 223.07,184.50" fill="none" stroke="#3C3C3B"/>
+<polygon points="240.00,154.40 273.86,179.00 260.93,218.80 219.07,218.80 206.14,179.00" fill="none" stroke="#3C3C3B"/>
+<polygon points="240.00,136.60 290.79,173.50 271.39,233.20 208.61,233.20 189.21,173.50" fill="none" stroke="#3C3C3B"/>
+<polygon points="240.00,118.80 307.72,168.00 281.85,247.60 198.15,247.60 172.28,168.00" fill="none" stroke="#3C3C3B"/>
+<polygon points="240.00,101.00 324.64,162.50 292.31,262.00 187.69,262.00 155.36,162.50" fill="none" stroke="#3C3C3B"/>
+<line x1="240" y1="190" x2="240.0" y2="101.0" stroke="#3C3C3B"/>
+<text x="240.0" y="82.31" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#E7E3D9">HTML</text>
+<text x="240.0" y="95.31" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#C3AC82">50%</text>
+<line x1="240" y1="190" x2="324.64402995026865" y2="162.4974875006297" stroke="#3C3C3B"/>
+<text x="342.4192762398251" y="156.7219598757619" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#E7E3D9">CSS</text>
+<text x="342.4192762398251" y="169.7219598757619" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start" fill="#C3AC82">25%</text>
+<line x1="240" y1="190" x2="292.3128874540301" y2="262.0025124993703" stroke="#3C3C3B"/>
+<text x="303.29859381937644" y="277.12304012423806" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#E7E3D9">JavaScript</text>
+<text x="303.29859381937644" y="290.12304012423806" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start" fill="#C3AC82">25%</text>
+<line x1="240" y1="190" x2="187.6871125459699" y2="262.0025124993703" stroke="#3C3C3B"/>
+<text x="176.70140618062356" y="277.12304012423806" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#E7E3D9">Jupyter Notebook</text>
+<text x="176.70140618062356" y="290.12304012423806" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="end" fill="#C3AC82">25%</text>
+<line x1="240" y1="190" x2="155.35597004973133" y2="162.4974875006297" stroke="#3C3C3B"/>
+<text x="137.58072376017492" y="156.7219598757619" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#E7E3D9">Python</text>
+<text x="137.58072376017492" y="169.7219598757619" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="end" fill="#C3AC82">25%</text>
+<polygon points="240.00,145.50 261.16,183.12 253.08,208.00 226.92,208.00 218.84,183.12" fill="#8EAEB9" fill-opacity=".24" stroke="#8EAEB9" stroke-width="2"/>
+<circle cx="240.00" cy="145.50" r="3.5" fill="#8EAEB9"/>
+<circle cx="261.16" cy="183.12" r="3.5" fill="#8EAEB9"/>
+<circle cx="253.08" cy="208.00" r="3.5" fill="#8EAEB9"/>
+<circle cx="226.92" cy="208.00" r="3.5" fill="#8EAEB9"/>
+<circle cx="218.84" cy="183.12" r="3.5" fill="#8EAEB9"/>
+<text x="240" y="325" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#A4A6A8">4 projetos públicos autorais · sem forks</text>
+<text x="240" y="341" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#A4A6A8">Percentual de projetos com a linguagem · não proficiência</text>
 </svg>
