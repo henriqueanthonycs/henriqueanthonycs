@@ -8,6 +8,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlencode, quote, urlsplit
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError, URLError
+import time
+import sys
 from html import escape
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -19,13 +22,34 @@ ICONS = {'Python':'python','JavaScript':'js','TypeScript':'ts','HTML':'html','CS
 def api(path, params=None):
     url = 'https://api.github.com' + path + ('?' + urlencode(params) if params else '')
     headers = {'Accept':'application/vnd.github+json','User-Agent':'public-profile-panels','X-GitHub-Api-Version':'2022-11-28'}
-    # A busca sem token permanece estritamente pública. O token do workflow
-    # é usado nas demais consultas para ampliar a cota de leitura.
+    # Consultas públicas: não dependem da autorização de outros repositórios.
+    # O token do workflow é uma alternativa para endpoints fora da busca global.
     token = os.getenv('GITHUB_TOKEN')
-    if token and not path.startswith('/search/'):
-        headers['Authorization'] = 'Bearer ' + token
-    with urlopen(Request(url, headers=headers), timeout=30) as response:
-        return json.load(response)
+    modes = [None, token] if token and not path.startswith('/search/') else [None]
+    last = None
+    for credential in modes:
+        request_headers = dict(headers)
+        if credential:
+            request_headers['Authorization'] = 'Bearer ' + credential
+        for attempt in range(2):
+            try:
+                print(f'Consultando {path} ({"autenticado" if credential else "publico"})', flush=True)
+                with urlopen(Request(url, headers=request_headers), timeout=30) as response:
+                    return json.load(response)
+            except HTTPError as exc:
+                last = RuntimeError(f'{path}: HTTP {exc.code} — {exc.read(1000).decode("utf-8", "replace")}')
+                print(str(last), file=sys.stderr, flush=True)
+                if exc.code in (500, 502, 503, 504) and attempt == 0:
+                    time.sleep(2)
+                    continue
+                break
+            except (URLError, TimeoutError) as exc:
+                last = RuntimeError(f'{path}: {exc}')
+                if attempt == 0:
+                    time.sleep(2)
+                    continue
+                break
+    raise last
 
 def pages(path, **params):
     page = 1
@@ -82,6 +106,8 @@ def stats(values, stamp):
         p.append(text(x+12,y+17,label,12,MUTED)); v=values[i]
         p.append(text(x+12,y+47,f'{v:,}'.replace(',','.') if isinstance(v,int) else '—',27,GOLD,weight='bold',font='Georgia, serif'))
         p.append(text(x+12,y+64,detail,10,MUTED))
+    if any(v is None for v in values) and not stamp.startswith('Aguardando'):
+        stamp += ' · — indisponível'
     p.append(text(240,343,stamp,10,MUTED,'middle'))
     return finish(p)
 
@@ -147,10 +173,20 @@ def collect():
         if langs:
             counts.update(k for k,v in langs.items() if v>0)
             total+=1
-    result=api('/search/commits',{'q':'author:'+USER,'per_page':1})
-    if result.get('incomplete_results'): raise RuntimeError('Busca de commits incompleta. Versão anterior preservada.')
-    socials=list(pages('/users/'+u+'/social_accounts'))
-    values=[user['public_repos'],result['total_count'],sum(r['stargazers_count'] for r in all_repos),user['followers'],len(counts),sum(r['forks_count'] for r in all_repos)]
+    commits = None
+    try:
+        result=api('/search/commits',{'q':'author:'+USER,'per_page':1})
+        if result.get('incomplete_results'):
+            raise RuntimeError('Busca de commits incompleta.')
+        commits=result['total_count']
+    except (RuntimeError, KeyError, ValueError) as exc:
+        print(f'::warning::Contagem de commits indisponível: {exc}', flush=True)
+    try:
+        socials=list(pages('/users/'+u+'/social_accounts'))
+    except (RuntimeError, ValueError) as exc:
+        print(f'::warning::Links sociais indisponíveis: {exc}', flush=True)
+        socials=[]
+    values=[user['public_repos'],commits,sum(r['stargazers_count'] for r in all_repos),user['followers'],len(counts),sum(r['forks_count'] for r in all_repos)]
     return user, projects, counts, total, values, socials
 
 def main():
