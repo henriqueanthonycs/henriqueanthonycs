@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img">
+<title>Mapa de linguagens</title>
+<rect x="1" y="1" width="478" height="358" rx="8" fill="#15171B" stroke="#3C3C3B"/>
+<text x="20" y="24" font-family="monospace" font-size="10" font-weight="bold" text-anchor="start" fill="#C3AC82">FIG. 01 / PRESENÇA NOS PROJETOS</text>
+<text x="20" y="50" font-family="Georgia, serif" font-size="23" font-weight="normal" text-anchor="start" fill="#E7E3D9">Mapa de linguagens</text>
+<path d="M20 62H460" stroke="#3C3C3B"/>
+<text x="240" y="190" font-family="Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#A4A6A8">Aguardando consulta ao GitHub</text>
+</svg>
