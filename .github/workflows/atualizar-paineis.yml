@@ -1,0 +1,37 @@
+name: Atualizar painéis do perfil
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 8 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perfil-paineis
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: python scripts/atualizar_paineis.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publicar painéis
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets/competencias.svg assets/github-stats.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Atualizar painéis do perfil'
+          git push
