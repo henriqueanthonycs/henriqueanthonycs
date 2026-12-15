@@ -1,4 +1,5 @@
 """Atualiza apenas os dois SVGs. README nunca é lido nem alterado."""
+# Versao 2026-12-15: paineis sem legendas, indentacao validada.
 import json
 import math
 import os
@@ -92,5 +93,3 @@ def base(title,sub):
 def finish(p):
     return '\n'.join(p+['</svg>'])+'\n'
 
-
-def radar(names,counts,total):
