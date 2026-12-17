@@ -11,23 +11,23 @@
 <polygon points="240.00,101.00 324.64,162.50 292.31,262.00 187.69,262.00 155.36,162.50" fill="none" stroke="#164D73"/>
 <line x1="240" y1="190" x2="240.0" y2="101.0" stroke="#164D73"/>
 <text x="240.0" y="82.31" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#A6E3FF">HTML</text>
-<text x="240.0" y="95.31" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#00BFFF">50%</text>
+<text x="240.0" y="95.31" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="middle" fill="#00BFFF">40%</text>
 <line x1="240" y1="190" x2="324.64402995026865" y2="162.4974875006297" stroke="#164D73"/>
-<text x="342.4192762398251" y="156.7219598757619" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#A6E3FF">CSS</text>
-<text x="342.4192762398251" y="169.7219598757619" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start" fill="#00BFFF">25%</text>
+<text x="342.4192762398251" y="156.7219598757619" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#A6E3FF">Python</text>
+<text x="342.4192762398251" y="169.7219598757619" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start" fill="#00BFFF">40%</text>
 <line x1="240" y1="190" x2="292.3128874540301" y2="262.0025124993703" stroke="#164D73"/>
-<text x="303.29859381937644" y="277.12304012423806" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#A6E3FF">JavaScript</text>
-<text x="303.29859381937644" y="290.12304012423806" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start" fill="#00BFFF">25%</text>
+<text x="303.29859381937644" y="277.12304012423806" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="start" fill="#A6E3FF">CSS</text>
+<text x="303.29859381937644" y="290.12304012423806" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="start" fill="#00BFFF">20%</text>
 <line x1="240" y1="190" x2="187.6871125459699" y2="262.0025124993703" stroke="#164D73"/>
-<text x="176.70140618062356" y="277.12304012423806" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#A6E3FF">Jupyter Notebook</text>
-<text x="176.70140618062356" y="290.12304012423806" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="end" fill="#00BFFF">25%</text>
+<text x="176.70140618062356" y="277.12304012423806" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#A6E3FF">JavaScript</text>
+<text x="176.70140618062356" y="290.12304012423806" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="end" fill="#00BFFF">20%</text>
 <line x1="240" y1="190" x2="155.35597004973133" y2="162.4974875006297" stroke="#164D73"/>
-<text x="137.58072376017492" y="156.7219598757619" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#A6E3FF">Python</text>
-<text x="137.58072376017492" y="169.7219598757619" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="end" fill="#00BFFF">25%</text>
-<polygon points="240.00,145.50 261.16,183.12 253.08,208.00 226.92,208.00 218.84,183.12" fill="#00BFFF" fill-opacity=".24" stroke="#00BFFF" stroke-width="2"/>
-<circle cx="240.00" cy="145.50" r="3.5" fill="#00BFFF"/>
-<circle cx="261.16" cy="183.12" r="3.5" fill="#00BFFF"/>
-<circle cx="253.08" cy="208.00" r="3.5" fill="#00BFFF"/>
-<circle cx="226.92" cy="208.00" r="3.5" fill="#00BFFF"/>
-<circle cx="218.84" cy="183.12" r="3.5" fill="#00BFFF"/>
+<text x="137.58072376017492" y="156.7219598757619" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="end" fill="#A6E3FF">Jupyter Notebook</text>
+<text x="137.58072376017492" y="169.7219598757619" font-family="Arial, sans-serif" font-size="10" font-weight="normal" text-anchor="end" fill="#00BFFF">20%</text>
+<polygon points="240.00,154.40 273.86,179.00 250.46,204.40 229.54,204.40 223.07,184.50" fill="#00BFFF" fill-opacity=".24" stroke="#00BFFF" stroke-width="2"/>
+<circle cx="240.00" cy="154.40" r="3.5" fill="#00BFFF"/>
+<circle cx="273.86" cy="179.00" r="3.5" fill="#00BFFF"/>
+<circle cx="250.46" cy="204.40" r="3.5" fill="#00BFFF"/>
+<circle cx="229.54" cy="204.40" r="3.5" fill="#00BFFF"/>
+<circle cx="223.07" cy="184.50" r="3.5" fill="#00BFFF"/>
 </svg>
